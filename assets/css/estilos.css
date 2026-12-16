@@ -1,0 +1,105 @@
+/* Pool de Transporte — estilos (mobile first) */
+:root{
+  --azul:#00205B; --azul-2:#1B3A78; --blanco:#FFFFFF; --gris:#F2F4F7; --gris-borde:#DDE2EA;
+  --texto-2:#4A5878; --texto-3:#5A6785; --azul-claro:#E3E8F4;
+  --ambar:#B45309; --ambar-claro:#FEF3E2;
+  --aviso:#FFF8E1; --aviso-borde:#F5D77A; --aviso-texto:#5C4200;
+  --sombra:0 1px 2px rgba(0,32,91,.08),0 4px 16px rgba(0,32,91,.06);
+  --radio:16px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--gris);color:var(--azul);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+svg{display:block;flex-shrink:0}
+.oculto{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #F5B940;outline-offset:2px}
+.contenedor{width:100%;max-width:560px;margin:0 auto}
+
+/* Encabezados */
+.hero{background:var(--azul);color:var(--blanco);padding:40px 24px 36px}
+.hero .icono-app{width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.hero h1{margin:0;font-size:28px;font-weight:800;letter-spacing:-.02em}
+.hero p{margin:4px 0 0;font-size:16px;color:#C9D3E6}
+.barra{background:var(--azul);color:var(--blanco);padding:12px 12px 18px}
+.barra .fila{display:flex;align-items:center;gap:8px}
+.btn-icono{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--blanco);background:transparent;border:0}
+.btn-icono:hover{background:rgba(255,255,255,.1)}
+.volver{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding-right:12px;font-weight:600;font-size:15px;color:var(--blanco)}
+.titulo-turno{display:flex;align-items:center;gap:14px;padding:6px 8px 0}
+.titulo-turno h1{margin:0;font-size:24px;font-weight:800}
+.titulo-turno p{margin:2px 0 0;font-size:14px;color:#C9D3E6}
+.insignia{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.insignia.sol{background:var(--ambar-claro);color:var(--ambar)}
+.insignia.luna{background:var(--azul-claro);color:var(--azul)}
+
+/* Inicio */
+.principal{flex:1;padding:20px 20px 24px;display:flex;flex-direction:column;gap:16px}
+.aviso{background:var(--aviso);border:1px solid var(--aviso-borde);border-radius:14px;padding:14px 16px;display:flex;gap:12px;color:var(--aviso-texto)}
+.aviso strong{display:block;font-size:14px;color:#6B4500;margin-bottom:2px}
+.aviso p{margin:0;font-size:14px;line-height:1.45;white-space:pre-line}
+.etiqueta{margin:8px 0 0;font-size:14px;font-weight:700;color:var(--texto-2);text-transform:uppercase;letter-spacing:.06em}
+.tarjeta-turno{background:var(--blanco);border-radius:18px;padding:20px;display:flex;align-items:center;gap:16px;box-shadow:var(--sombra);transition:transform .12s}
+.tarjeta-turno:active{transform:scale(.98)}
+.tarjeta-turno .insignia{width:60px;height:60px;border-radius:16px}
+.tarjeta-turno .txt{flex:1;display:flex;flex-direction:column;gap:3px}
+.tarjeta-turno .nombre{font-size:20px;font-weight:700}
+.tarjeta-turno .detalle{font-size:14px;color:var(--texto-3)}
+.actualizado{display:block;font-size:13px;line-height:1.7;color:var(--texto-3);padding-top:4px;text-align:center}
+.actualizado strong{color:var(--azul)}
+.pie{padding:20px 24px 28px;text-align:center;border-top:1px solid var(--gris-borde);font-size:13px;font-weight:600;color:var(--texto-2);letter-spacing:.04em}
+
+/* Lista de rutas */
+.buscador{padding:16px 20px 8px}
+.caja-busqueda{display:flex;align-items:center;gap:10px;background:var(--blanco);border:1px solid #D5DBE6;border-radius:12px;padding:0 14px;height:48px}
+.caja-busqueda input{border:0;outline:0;flex:1;min-width:0;font:inherit;font-size:16px;color:var(--azul);background:transparent}
+.caja-busqueda input::placeholder{color:#7A859E}
+.lista{list-style:none;margin:0;padding:8px 20px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.ruta{background:var(--blanco);border-radius:14px;padding:12px 14px 14px;box-shadow:0 1px 2px rgba(0,32,91,.07)}
+.ruta-cab{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.ruta-num{width:36px;height:36px;border-radius:10px;background:var(--azul);color:var(--blanco);font-weight:700;display:flex;align-items:center;justify-content:center}
+.ruta-cab h2{margin:0;font-size:16px;font-weight:700}
+.ruta-cab .sub{font-size:13px;color:var(--texto-3)}
+.ruta-cab .completa{margin-left:auto;font-size:13px;font-weight:600;color:var(--azul-2);min-height:44px;display:flex;align-items:center;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
+.subrutas{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:6px}
+.subruta{height:44px;border-radius:10px;background:var(--azul-claro);color:var(--azul);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.subruta:hover,.subruta:focus-visible{background:var(--azul);color:var(--blanco)}
+.subruta.coincide{background:var(--azul);color:var(--blanco)}
+.colonias-coinciden{margin:10px 0 0;font-size:13px;color:var(--texto-3);line-height:1.4}
+.vacio{margin:24px 20px;text-align:center;color:var(--texto-3);font-size:15px;line-height:1.5}
+
+/* Mensajes */
+.mensaje{margin:24px 20px;background:var(--blanco);border-radius:14px;padding:20px;text-align:center;box-shadow:var(--sombra);line-height:1.5}
+.mensaje h2{margin:0 0 6px;font-size:18px}
+.mensaje p{margin:0 0 14px;color:var(--texto-3);font-size:15px}
+
+/* Visor */
+body.visor{height:100vh;height:100dvh;overflow:hidden}
+.barra-visor{background:var(--azul);color:var(--blanco);padding:8px 8px 10px;display:flex;align-items:center;gap:6px}
+.barra-visor .info{flex:1;min-width:0}
+.barra-visor h1{margin:0;font-size:18px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.barra-visor p{margin:0;font-size:13px;color:#C9D3E6}
+.lienzo{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;background:#E6E9EF;position:relative}
+.paginas{padding:12px;display:flex;flex-direction:column;align-items:center;gap:12px;min-width:min-content}
+.paginas canvas{background:#fff;box-shadow:0 2px 10px rgba(0,32,91,.15);border-radius:2px}
+.cargando{position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;color:var(--texto-3);font-size:15px}
+.giro{width:32px;height:32px;border:3px solid var(--gris-borde);border-top-color:var(--azul);border-radius:50%;animation:girar .8s linear infinite}
+@keyframes girar{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.giro{animation:none}.tarjeta-turno{transition:none}}
+.zoom{position:absolute;right:16px;bottom:16px;display:flex;flex-direction:column;background:var(--blanco);border-radius:12px;box-shadow:0 2px 10px rgba(0,32,91,.2);overflow:hidden}
+.zoom button{width:48px;height:48px;border:0;background:transparent;color:var(--azul);font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.zoom button+button{border-top:1px solid var(--gris-borde)}
+.zoom-envoltura{position:relative;flex:1;display:flex;flex-direction:column;min-height:0}
+.acciones{background:var(--blanco);border-top:1px solid var(--gris-borde);padding:12px 16px calc(14px + env(safe-area-inset-bottom))}
+.acciones .botones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.btn{min-height:48px;border-radius:12px;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px;padding:0 8px;text-align:center;line-height:1.2}
+.btn-primario{background:var(--azul);color:var(--blanco);border:0}
+.btn-secundario{background:var(--blanco);color:var(--azul);border:1.5px solid var(--azul)}
+.acciones .ayuda{margin:8px 0 0;font-size:12px;color:var(--texto-3);text-align:center}
+
+@media (min-width:600px){
+  .hero{padding:56px 24px 48px}
+  .principal,.buscador,.lista{padding-left:0;padding-right:0}
+}

@@ -1,0 +1,29 @@
+{
+  "ultimaActualizacion": "2026-12-16",
+  "vigencia": "Enero 2027",
+
+  "avisos": [
+    {
+      "activo": false,
+      "titulo": "Aviso importante",
+      "texto": "Escribe aquí el aviso. Por ejemplo: la subruta 7C cambia su punto de salida a partir del 10 de enero.",
+      "desde": "2027-01-01",
+      "hasta": "2027-01-31"
+    }
+  ],
+
+  "turnos": [
+    {
+      "id": "primer-turno",
+      "nombre": "Primer turno",
+      "icono": "sol",
+      "activo": true
+    },
+    {
+      "id": "segundo-turno",
+      "nombre": "Segundo turno",
+      "icono": "luna",
+      "activo": true
+    }
+  ]
+}

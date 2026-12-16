@@ -1,0 +1,1030 @@
+{
+  "rutas": [
+    {
+      "ruta": 1,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "1A",
+          "colonias": [
+            "Vista San Guillermo"
+          ]
+        },
+        {
+          "id": "1B",
+          "colonias": [
+            "Laderas de San Guillermo I",
+            "Vista San Guillermo",
+            "Rinconada Los Nogales"
+          ]
+        },
+        {
+          "id": "1C",
+          "colonias": [
+            "Laderas de San Guillermo II",
+            "Laderas de San Guillermo I"
+          ]
+        },
+        {
+          "id": "1D",
+          "colonias": [
+            "Rinconada Sierra Azul",
+            "Rinconada los Nogales"
+          ]
+        },
+        {
+          "id": "1E",
+          "colonias": [
+            "Urbivillas Prado Sur"
+          ]
+        },
+        {
+          "id": "1F",
+          "colonias": [
+            "Urbivillas Prado Sur"
+          ]
+        },
+        {
+          "id": "1G",
+          "colonias": [
+            "Santa Eulalia",
+            "Vistas de San Guillermo"
+          ]
+        },
+        {
+          "id": "1H",
+          "colonias": [
+            "Laderas de San Guillermo II",
+            "Portal del Valle",
+            "Laderas de San Guillermo I"
+          ]
+        },
+        {
+          "id": "1I",
+          "colonias": []
+        },
+        {
+          "id": "1P",
+          "colonias": [
+            "Vistas San Guillermo",
+            "Vistas del Valle"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 2,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "2A",
+          "colonias": [
+            "Cerro de la Cruz",
+            "Col. PRI",
+            "Col. B. Federal",
+            "Campesina"
+          ]
+        },
+        {
+          "id": "2B",
+          "colonias": [
+            "Valle de la Madrid",
+            "Cerro de la Cruz",
+            "Campesina"
+          ]
+        },
+        {
+          "id": "2C",
+          "colonias": [
+            "Cerro de la Cruz",
+            "Campesina"
+          ]
+        },
+        {
+          "id": "2D",
+          "colonias": [
+            "Campesina",
+            "Col. Guadalupe",
+            "Abraham Gonzálesz"
+          ]
+        },
+        {
+          "id": "2E",
+          "colonias": [
+            "Cerro de la Cruz",
+            "Col. PRI"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 3,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "3A",
+          "colonias": [
+            "Rosario",
+            "Díaz Ordaz",
+            "Frac. R. Almada",
+            "Genaro Vázquez",
+            "Cerro de la Cruz"
+          ]
+        },
+        {
+          "id": "3B",
+          "colonias": [
+            "Rosario",
+            "Díaz Ordaz",
+            "Frac. R. Almada"
+          ]
+        },
+        {
+          "id": "3C",
+          "colonias": [
+            "Díaz Ordaz",
+            "Frac. R. Almada",
+            "Genaro Vázquez",
+            "Cerro de la Cruz"
+          ]
+        },
+        {
+          "id": "3D",
+          "colonias": [
+            "Genaro Vázquez",
+            "Valle de la Madrid",
+            "Cerro de la Cruz",
+            "Campesina",
+            "Guadalupe"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 4,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "4A",
+          "colonias": [
+            "Toribio Ortega",
+            "Valle Dorado",
+            "11 de Febrero",
+            "Crucero",
+            "Veteranos",
+            "Avalos"
+          ]
+        },
+        {
+          "id": "4B",
+          "colonias": []
+        },
+        {
+          "id": "4C",
+          "colonias": [
+            "Valle Dorado",
+            "Praderas",
+            "Valles del Sur",
+            "Crucero",
+            "Veteranos",
+            "Avalos"
+          ]
+        },
+        {
+          "id": "4D",
+          "colonias": [
+            "Las Torres",
+            "11 de Febrero",
+            "Veteranos",
+            "Crucero",
+            "Avalos"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 5,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "5A",
+          "colonias": [
+            "Villa Juárez"
+          ]
+        },
+        {
+          "id": "5B",
+          "colonias": [
+            "Mármol III",
+            "Villa Juárez",
+            "Servidor Agrario",
+            "División del Norte",
+            "Misael Núñez"
+          ]
+        },
+        {
+          "id": "5C",
+          "colonias": [
+            "Villa Juárez",
+            "Rigoberto Quiroz",
+            "Marmol III",
+            "Misael Núñez"
+          ]
+        },
+        {
+          "id": "5D",
+          "colonias": [
+            "Villa Juárez",
+            "Servidor Agrario",
+            "Ricardo Flores Magón",
+            "Plan de Ayala"
+          ]
+        },
+        {
+          "id": "5E",
+          "colonias": [
+            "Villa Juárez",
+            "División del Norte",
+            "Marmol III",
+            "Misael Núñez"
+          ]
+        },
+        {
+          "id": "5F",
+          "colonias": [
+            "Villa Juárez",
+            "Rigoberto Quiroz",
+            "Marmol III",
+            "Misael Núñez"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 6,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "6A",
+          "colonias": [
+            "Marmol III",
+            "San Jorge",
+            "U.P.",
+            "Dale",
+            "Cuarteles",
+            "Mirador"
+          ]
+        },
+        {
+          "id": "6B",
+          "colonias": [
+            "Marmol III",
+            "San Jorge",
+            "U.P.",
+            "Dale",
+            "Cuarteles",
+            "Mirador"
+          ]
+        },
+        {
+          "id": "6C",
+          "colonias": [
+            "Cumbres del Sur",
+            "Lázaro Cárdenas",
+            "Frac. Cerro Grande",
+            "Dale",
+            "Cuarteles",
+            "Col. Zarco",
+            "Mirador"
+          ]
+        },
+        {
+          "id": "6D",
+          "colonias": [
+            "Unidad Proletaria",
+            "Col. Dale",
+            "Col. Rosario"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 7,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "7A",
+          "colonias": [
+            "Vistas Cerro Grande",
+            "Secretaría La Marína",
+            "Luis Donaldo Colosio"
+          ]
+        },
+        {
+          "id": "7B",
+          "colonias": [
+            "Las Norias",
+            "Secretaría La Marína",
+            "Vistas Cerro Grande",
+            "Granjas Cerro Grande",
+            "Mármol II y III",
+            "División del Norte"
+          ]
+        },
+        {
+          "id": "7C",
+          "colonias": [
+            "Vistas Cerro Grande",
+            "Granja Cerro Grande"
+          ]
+        },
+        {
+          "id": "7D",
+          "colonias": [
+            "Vista Hermosa",
+            "Secretaria de la Marina",
+            "Granjas Cerro Grande",
+            "Vistas Cerro Grande",
+            "Mármol III"
+          ]
+        },
+        {
+          "id": "7E",
+          "colonias": [
+            "Vistas Cerro Grande",
+            "Secretaría La Marína",
+            "Luis Donaldo Colosio"
+          ]
+        },
+        {
+          "id": "7F",
+          "colonias": [
+            "Vista Hermosa",
+            "Secretaria de la Marina",
+            "Granjas Cerro Grande",
+            "Vistas Cerro Grande",
+            "Mármol III",
+            "División del Norte",
+            "Misael Nuñez"
+          ]
+        },
+        {
+          "id": "7G",
+          "colonias": [
+            "Granjas Cerro Grande",
+            "Secretaría La Marína",
+            "Vista Hermosa"
+          ]
+        },
+        {
+          "id": "7H",
+          "colonias": [
+            "Vistas Cerro Grande",
+            "Secretaría La Marína"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 8,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "8A",
+          "colonias": [
+            "Girasoles II",
+            "Palestina",
+            "Girasoles I",
+            "La Industrial"
+          ]
+        },
+        {
+          "id": "8B",
+          "colonias": [
+            "Las Galeras",
+            "Girasoles II",
+            "Palestina",
+            "La Industrial"
+          ]
+        },
+        {
+          "id": "8C",
+          "colonias": [
+            "Girasoles III",
+            "Viñedos California",
+            "Los Naranjos"
+          ]
+        },
+        {
+          "id": "8D",
+          "colonias": [
+            "Girasoles IV",
+            "Palestina",
+            "Tiradores",
+            "La Industrial"
+          ]
+        },
+        {
+          "id": "8E",
+          "colonias": [
+            "Girasoles III",
+            "Viñedos California",
+            "Los Naranjos"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 9,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "9A",
+          "colonias": [
+            "Jardines de Oriente",
+            "Camino Real",
+            "Los Naranjos"
+          ]
+        },
+        {
+          "id": "9B",
+          "colonias": [
+            "Jardines de Oriente"
+          ]
+        },
+        {
+          "id": "9C",
+          "colonias": [
+            "Camino Real"
+          ]
+        },
+        {
+          "id": "9D",
+          "colonias": [
+            "Jardines de Oriente"
+          ]
+        },
+        {
+          "id": "9E",
+          "colonias": [
+            "Camino Real"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 10,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "10A",
+          "colonias": [
+            "Pórticos de Bella Cumbre",
+            "Ampliación Lealtad",
+            "Lealtad I",
+            "San Rafael",
+            "Barrio de Londres"
+          ]
+        },
+        {
+          "id": "10B",
+          "colonias": [
+            "Melchor Ocampo",
+            "Antiguo Lienzo Charro",
+            "Ladrilleros",
+            "2 de Octubre"
+          ]
+        },
+        {
+          "id": "10C",
+          "colonias": [
+            "Cerro Coronel II",
+            "2 de Octubre",
+            "Amp. 2 de Octubre"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 11,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "11A",
+          "colonias": [
+            "Desarrollo Urbano",
+            "Chula Vista",
+            "Barrio de Londres"
+          ]
+        },
+        {
+          "id": "11B",
+          "colonias": [
+            "Santa Rosa",
+            "La Joya",
+            "La Minita",
+            "Madera 65",
+            "Toribio Ortega",
+            "San Rafael"
+          ]
+        },
+        {
+          "id": "11C",
+          "colonias": [
+            "Desarrollo Urbano",
+            "Chula Vista",
+            "Lealtad 2",
+            "San Rafael"
+          ]
+        },
+        {
+          "id": "11D",
+          "colonias": [
+            "Santa Rosa",
+            "La Joya",
+            "La Minita",
+            "Madera 65",
+            "Toribio Ortega",
+            "San Rafael"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 12,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "12A",
+          "colonias": [
+            "Punta Oriente",
+            "Rinconada Alamedas"
+          ]
+        },
+        {
+          "id": "12B",
+          "colonias": [
+            "Punta Oriente"
+          ]
+        },
+        {
+          "id": "12C",
+          "colonias": [
+            "Punta Oriente"
+          ]
+        },
+        {
+          "id": "12D",
+          "colonias": [
+            "Punta Oriente"
+          ]
+        },
+        {
+          "id": "12E",
+          "colonias": [
+            "Punta Oriente",
+            "Rinconada Alamedas"
+          ]
+        },
+        {
+          "id": "12F",
+          "colonias": [
+            "Punta Oriente"
+          ]
+        },
+        {
+          "id": "12G",
+          "colonias": [
+            "Punta Oriente",
+            "Sol de Oriente",
+            "Jardines de San Agustín"
+          ]
+        },
+        {
+          "id": "12H",
+          "colonias": [
+            "Sol de Oriente",
+            "Jardines de San Agustín",
+            "Portal del Real",
+            "Punta Naranjos"
+          ]
+        },
+        {
+          "id": "12I",
+          "colonias": [
+            "Jardines de San Agustín",
+            "Punta Naranjos"
+          ]
+        },
+        {
+          "id": "12J",
+          "colonias": [
+            "Jardines de San Agustín",
+            "Portal del Real",
+            "Punta Naranjos"
+          ]
+        },
+        {
+          "id": "12K",
+          "colonias": [
+            "Romanzza",
+            "Junta de los Rios"
+          ]
+        },
+        {
+          "id": "12L",
+          "colonias": [
+            "Punta Oriente",
+            "Punta Naranjos"
+          ]
+        },
+        {
+          "id": "12M",
+          "colonias": [
+            "Jardines de San Agustín",
+            "Punta Oriente",
+            "Camino Real"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 13,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "13A",
+          "colonias": [
+            "Ramón Reyes",
+            "Hidalgo",
+            "Martín López",
+            "Campesina"
+          ]
+        },
+        {
+          "id": "13B",
+          "colonias": [
+            "Zootecnia",
+            "Esperanza",
+            "Martin Lopez"
+          ]
+        },
+        {
+          "id": "13C",
+          "colonias": [
+            "Pavis Borunda",
+            "Frac. Aires del Sur",
+            "Malvinas",
+            "Los Pinos"
+          ]
+        },
+        {
+          "id": "13D",
+          "colonias": [
+            "Pavis Borunda",
+            "Frac. Aires del Sur",
+            "Malvinas",
+            "Genaro Vázquez",
+            "Los Pinos"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 14,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "14A",
+          "colonias": [
+            "Villa Nueva",
+            "Revolución",
+            "Panorámico"
+          ]
+        },
+        {
+          "id": "14B",
+          "colonias": [
+            "Jardines del Norte",
+            "CTM",
+            "Fco Villa Nueva",
+            "Revolución",
+            "Fco Villa"
+          ]
+        },
+        {
+          "id": "14C",
+          "colonias": [
+            "Jardines del Norte",
+            "CTM",
+            "Fco Villa Nueva",
+            "Revolución",
+            "Fco Villa"
+          ]
+        },
+        {
+          "id": "14D",
+          "colonias": [
+            "Tierra y Libertad",
+            "Infonavit",
+            "Diego Lucero",
+            "Los Mezquites",
+            "Saucito",
+            "Frac. Colinas del Sol"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 15,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "15A",
+          "colonias": [
+            "Vicente Güereca",
+            "Los Portales",
+            "Los Olivos",
+            "Vida Digna",
+            "20 Aniversario"
+          ]
+        },
+        {
+          "id": "15B",
+          "colonias": [
+            "Vicente Güereca",
+            "Los Portales",
+            "Los Olivos",
+            "Vida Digna",
+            "20 Aniversario"
+          ]
+        },
+        {
+          "id": "15C",
+          "colonias": [
+            "Laderas",
+            "Miguel Sigala",
+            "20 Aniversario",
+            "Solidaridad Popular",
+            "Vicente Guereca",
+            "Maria Elena Hernández"
+          ]
+        },
+        {
+          "id": "15D",
+          "colonias": [
+            "Laderas",
+            "Miguel Sigala",
+            "20 Aniversario",
+            "Solidaridad Popular",
+            "Vicente Guereca",
+            "Maria Elena Hernández"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 16,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "16A",
+          "colonias": [
+            "Nombre de Dios",
+            "2 de Junio",
+            "C.D.P.",
+            "Revolución",
+            "C.T.M.",
+            "Villa Nueva",
+            "Gloria",
+            "Infonavit"
+          ]
+        },
+        {
+          "id": "16B",
+          "colonias": [
+            "2 de Junio",
+            "C.D.P.",
+            "Revolución",
+            "Villa Nueva",
+            "Gloria",
+            "Panorámico"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 17,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "17A",
+          "colonias": [
+            "Tarahumara",
+            "Santa Cecilia",
+            "Jardines del Sol",
+            "Villas del Rey",
+            "Villas del Real",
+            "Panorámico"
+          ]
+        },
+        {
+          "id": "17B",
+          "colonias": [
+            "Santa Cecilia",
+            "Dumas",
+            "El Porvenir",
+            "Villas del Real",
+            "Jardines del Sol",
+            "Valle del Sauco",
+            "Vilas del Rey",
+            "Cafetales",
+            "Vendanova"
+          ]
+        },
+        {
+          "id": "17C",
+          "colonias": [
+            "Misión Universidad",
+            "Campo Bello",
+            "Jardines Universidad",
+            "Campo Bello",
+            "Nuevo Paraiso"
+          ]
+        },
+        {
+          "id": "17D",
+          "colonias": [
+            "Fco. Ruiz Massieu",
+            "Dumas",
+            "Progreso Nacional",
+            "Luis Donaldo Colosio Murrieta",
+            "Porvenir",
+            "Villa del Real"
+          ]
+        },
+        {
+          "id": "17E",
+          "colonias": [
+            "Villas del Real",
+            "Villas del Rey",
+            "Jardines del Sol",
+            "Cafetales",
+            "Universidad"
+          ]
+        },
+        {
+          "id": "17F",
+          "colonias": [
+            "Fco. Ruiz Massieu",
+            "Dumas",
+            "Progreso Nacional",
+            "Luis Donaldo Colosio Murrieta",
+            "Porvenir",
+            "Villa del Real"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 18,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "18A",
+          "colonias": [
+            "Chihuahua 2000",
+            "Alamedas",
+            "Revolución",
+            "Santa Bárbara",
+            "Lourdes",
+            "Panorámico"
+          ]
+        },
+        {
+          "id": "18B",
+          "colonias": [
+            "Chihuahua 2000",
+            "Quintas Quijote",
+            "Paseos de Chihuahua"
+          ]
+        },
+        {
+          "id": "18C",
+          "colonias": [
+            "Insurgentes ll",
+            "Renovación",
+            "Tierra y Libertad",
+            "Anexo Barbarita",
+            "Lomas Karike",
+            "Mezquites",
+            "Saucito"
+          ]
+        },
+        {
+          "id": "18D",
+          "colonias": [
+            "Chihuahua 2000",
+            "Ponce de León",
+            "Nuevo Horizonte",
+            "Dos de Junio",
+            "Nombre de Dios",
+            "Jardines del Nte.",
+            "Vallarta",
+            "Lagos",
+            "Las Granjas"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 19,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "19A",
+          "colonias": [
+            "Atenas",
+            "Mineral II",
+            "Mineral III",
+            "Progreso Nacionla",
+            "Paseos de Chihuahua"
+          ]
+        },
+        {
+          "id": "19C",
+          "colonias": [
+            "Revolución",
+            "Fco Villa Nueva",
+            "Fco Villa"
+          ]
+        },
+        {
+          "id": "19D",
+          "colonias": [
+            "Mineral II Etapa",
+            "Quintas Carolinas"
+          ]
+        },
+        {
+          "id": "19E",
+          "colonias": [
+            "Jardines del Sacramento",
+            "Potreros",
+            "Las Quintas"
+          ]
+        }
+      ]
+    },
+    {
+      "ruta": 20,
+      "rutaCompleta": true,
+      "subrutas": [
+        {
+          "id": "20A",
+          "colonias": [
+            "Riberas de Sacramento",
+            "Ampliación Vistas del Norte",
+            "Vistas del Norte"
+          ]
+        },
+        {
+          "id": "20B",
+          "colonias": [
+            "Vistas del Norte",
+            "Riberas de Sacramento"
+          ]
+        },
+        {
+          "id": "20C",
+          "colonias": [
+            "Vistas del Norte",
+            "Riberas de Sacramento"
+          ]
+        },
+        {
+          "id": "20D",
+          "colonias": [
+            "Riberas de Sacramento",
+            "Vistas del Norte",
+            "Los Arroyos"
+          ]
+        },
+        {
+          "id": "20E",
+          "colonias": [
+            "Vistas del Norte",
+            "Riberas de Sacramento"
+          ]
+        },
+        {
+          "id": "20F",
+          "colonias": [
+            "Vistas del Norte",
+            "Riberas de Sacramento"
+          ]
+        }
+      ]
+    }
+  ]
+}

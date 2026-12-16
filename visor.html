@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Horario · Pool de Transporte</title>
+<meta name="theme-color" content="#00205B">
+<link rel="icon" href="assets/img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+<body class="visor">
+<header class="barra-visor">
+  <a class="btn-icono" id="atras" href="index.html" aria-label="Regresar a las rutas"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></a>
+  <div class="info"><h1 id="titulo">Cargando…</h1><p id="subtitulo"></p></div>
+  <a class="btn-icono" href="index.html" aria-label="Ir al inicio"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></a>
+</header>
+<div class="zoom-envoltura">
+  <div class="lienzo" id="lienzo">
+    <div class="paginas" id="paginas"></div>
+    <div class="cargando" id="cargando"><div class="giro"></div><span>Cargando documento…</span></div>
+  </div>
+  <div class="zoom oculto" id="zoom">
+    <button type="button" id="mas" aria-label="Ampliar">+</button>
+    <button type="button" id="ajustar" aria-label="Ajustar al ancho" style="font-size:12px">Ajustar</button>
+    <button type="button" id="menos" aria-label="Reducir">−</button>
+  </div>
+</div>
+<div class="acciones">
+  <div class="botones">
+    <a class="btn btn-primario" id="descargar" href="#" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Descargar</a>
+    <a class="btn btn-secundario" id="abrir" href="#" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Abrir en navegador</a>
+  </div>
+  <p class="ayuda">¿No se ve el documento? Toca «Abrir en navegador».</p>
+</div>
+<script src="assets/js/comun.js"></script>
+<script nomodule>
+  document.getElementById('cargando').innerHTML = '<span style="padding:0 24px;text-align:center">Este navegador no puede mostrar el documento aquí. Usa «Abrir en navegador» o «Descargar».</span>';
+</script>
+<script type="module" src="assets/js/visor.js"></script>
+</body>
+</html>
